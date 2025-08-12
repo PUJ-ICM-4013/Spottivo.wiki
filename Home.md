@@ -15,7 +15,7 @@
 ## 4. Entregables
 
 ### 📄 Presentación de la propuesta
-[Descargar presentación (PDF)](https://github.com/usuario/repositorio/blob/main/docs/Presentacion.pdf)
+[Descargar presentación (PDF)](entregables/Spottivo (1).pdf)
 [text](url)
 ### ⚙️ Diagrama de casos de uso / Historias de usuario
 ![Casos de uso](https://github.com/usuario/repositorio/blob/main/docs/CasosDeUso.png)
