@@ -1,10 +1,10 @@
 # Presentación del Proyecto
 
 ## 1. Nombre del Equipo
-**Innovadores Digitales**
+**Cuerna**
 
 ## 2. Nombre del Proyecto
-**VetCare App**
+**Spottivo**
 
 ## 3. Integrantes
 
@@ -16,7 +16,7 @@
 
 ### 📄 Presentación de la propuesta
 [Descargar presentación (PDF)](https://github.com/usuario/repositorio/blob/main/docs/Presentacion.pdf)
-
+[text](url)
 ### ⚙️ Diagrama de casos de uso / Historias de usuario
 ![Casos de uso](https://github.com/usuario/repositorio/blob/main/docs/CasosDeUso.png)
 
