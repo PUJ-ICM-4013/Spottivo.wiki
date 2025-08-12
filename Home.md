@@ -15,8 +15,7 @@
 ## 4. Entregables
 
 ### 📄 Presentación de la propuesta
-[Descargar presentación (PDF)](entregables/Spottivo (1).pdf)
-[text](url)
+[Descargar presentación (PDF)](https://github.com/PUJ-ICM-4013/Spottivo/blob/main/entregables/Spottivo%20(1).pdf)
 ### ⚙️ Diagrama de casos de uso / Historias de usuario
 ![Casos de uso](https://github.com/usuario/repositorio/blob/main/docs/CasosDeUso.png)
 
