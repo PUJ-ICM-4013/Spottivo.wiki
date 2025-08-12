@@ -1,10 +1,10 @@
 # Presentación del Proyecto
 
 ## 1. Nombre del Equipo
-**Cuerna**
+###  **Cuerna**
 
 ## 2. Nombre del Proyecto
-**Spottivo**
+### **Spottivo**
 
 ## 3. Integrantes
 
@@ -19,5 +19,9 @@
 ### ⚙️ Diagrama de casos de uso / Historias de usuario
 ![Casos de uso](https://github.com/usuario/repositorio/blob/main/docs/CasosDeUso.png)
 
+### 📄 Formato Lean Canvas
+<img width="1106" height="630" alt="lcicm" src="https://github.com/user-attachments/assets/fc915919-1e14-427e-89ef-c7eeb4197903" />
+
+
 ### 🏗️ Diagrama de clases inicial
-<img width="1080" height="800" alt="Diagrama de clases" src="https://github.com/user-attachments/assets/606a8054-4d0c-44b9-b59e-d9641b93bb0e" />
+<img width="1280" height="800" alt="Diagrama de clases" src="https://github.com/user-attachments/assets/606a8054-4d0c-44b9-b59e-d9641b93bb0e" />
