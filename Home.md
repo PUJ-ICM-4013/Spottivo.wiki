@@ -10,7 +10,7 @@
 
 | Foto | Nombre | Mini Biografía |
 |------|--------|----------------|
-|<img src="https://github.com/user-attachments/assets/afd731ec-3833-447c-8e06-1cadb84afd53" alt="Foto Kevin" width="250" height="120"> | **Kevin Garay** | Estudiante de ingeniería de sistemas, músico aficionado y entusiasta de la programación.|
+|<img src="https://github.com/user-attachments/assets/afd731ec-3833-447c-8e06-1cadb84afd53" alt="Foto Kevin" width="250" height="120"> | **Kevin Garay** | Estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana, músico aficionado y entusiasta de la programación.|
 
 ## 4. Entregables
 
