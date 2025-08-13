@@ -13,7 +13,7 @@
 |<img src="https://github.com/user-attachments/assets/afd731ec-3833-447c-8e06-1cadb84afd53" alt="Foto Kevin" width="250" height="120"> | **Kevin Garay** | Estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana, músico aficionado y entusiasta de la programación.|
 |<img src="https://avatars.githubusercontent.com/u/175968633?s=400&u=410106294bc2d4a5a48d4b93e957d284aeadc41e&v=4" alt="Foto Gabo" width="250" height="120"> | **Gabriel Camacho** | Estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana, apasionado de la musica de cantina, aficionado a la Formula 1 y parchador especializado.|
 |<img src="https://avatars.githubusercontent.com/u/197832825?s=400&u=56bdcc8681474b1ba55aa595d76a5ce047dfb9c8&v=4" alt="Foto Vanesa" width="250" height="120"> | **Vanesa Florez** | Estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana, amante de dibujar y colorear, ojialegre y especialidad en procastinar.|
-|<img src="C:\Users\Asus\Downloads\![46089631-006e-444e-997f-10a428f35b1c](https://github.com/user-attachments/assets/e3cba990-3726-4543-a074-886b036c409c)" alt="Foto Santi" width="250" height="120"> | **Santiago Avila** | Estudiante de ingeniería de sistemas y ingenieria mecatronica de la Pontificia Universidad Javeriana, loscon (no puede decir la r), especilizado en poner otra botella en la mesa, master es rechazar a las feas.|
+|<img src="https://github.com/account" alt="Foto Santi" width="250" height="120"> | **Santiago Avila** | Estudiante de ingeniería de sistemas y ingenieria mecatronica de la Pontificia Universidad Javeriana, loscon (no puede decir la r), especilizado en poner otra botella en la mesa, master es rechazar a las feas.|
 ## 4. Entregables
 
 ### 📄 Presentación de la propuesta
