@@ -11,6 +11,7 @@
 | Foto | Nombre | Mini Biografía |
 |------|--------|----------------|
 |<img src="https://github.com/user-attachments/assets/afd731ec-3833-447c-8e06-1cadb84afd53" alt="Foto Kevin" width="250" height="120"> | **Kevin Garay** | Estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana, músico aficionado y entusiasta de la programación.|
+|<img src="https://avatars.githubusercontent.com/u/175968633?s=400&u=410106294bc2d4a5a48d4b93e957d284aeadc41e&v=4" alt="Foto Gabo" width="250" height="120"> | **Gabriel Camacho** | Estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana, apasionado de la musica de cantina, aficionado a la Formula 1 y parchador especializado.|
 
 ## 4. Entregables
 
