@@ -19,7 +19,7 @@
 ### 📄 Presentación de la propuesta
 [Descargar presentación (PDF)](https://github.com/PUJ-ICM-4013/Spottivo/blob/main/entregables/Spottivo%20(1).pdf)
 ### 📄 Documentacion del Lean Canvas
-[Descargar presentación (PDF)](https://github.com/PUJ-ICM-4013/Spottivo/blob/main/entregables/Spottivo%20(1).pdf)
+[Descargar presentación (PDF)](https://github.com/PUJ-ICM-4013/Spottivo/blob/main/entregables/Spottivo%20-%20diagrama%20de%20clases.pdf)
 ### ⚙️ Diagrama de casos de uso / Historias de usuario
 ![Casos de uso](https://github.com/usuario/repositorio/blob/main/docs/CasosDeUso.png)
 
