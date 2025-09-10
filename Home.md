@@ -24,7 +24,7 @@
 ![Casos de uso](https://github.com/usuario/repositorio/blob/main/docs/CasosDeUso.png)
 
 ### 📄 Formato Lean Canvas
-<img width="1106" height="630" alt="lcicm" src="https://github.com/user-attachments/assets/fc915919-1e14-427e-89ef-c7eeb4197903" />
+<img width="573" height="777" alt="Untitled" src="https://github.com/user-attachments/assets/f71518b0-0564-4cbf-89f1-09263f292910" />
 
 
 ### 🏗️ Diagrama de clases inicial
