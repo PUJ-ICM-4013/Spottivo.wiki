@@ -16,10 +16,9 @@
 |<img src="https://avatars.githubusercontent.com/u/186431168?v=4" alt="Foto Santi" width="250" height="120"> | **Santiago Avila** | Estudiante de ingeniería de sistemas y ingenieria mecatronica de la Pontificia Universidad Javeriana, loscon (no puede decir la r), especilizado en poner otra botella en la mesa, master es rechazar a las feas.|
 ## 4. Entregables
 
-### 📄 Presentación de la propuesta
+### 📄 Presentación de la entrega 2
 [Descargar presentación (PDF)](https://github.com/PUJ-ICM-4013/Spottivo/blob/219983e3582e6702f89e810a89d5b61eea987d33/Spottivo%20Entrega%202.pdf)
-### ⚙️ Diagrama de casos de uso / Historias de usuario
-<img width="573" height="777" alt="Untitled" src="https://github.com/user-attachments/assets/f71518b0-0564-4cbf-89f1-09263f292910" />
+
 
 ### 📄 Formato Lean Canvas
 [Descargar presentación (WORD)](https://github.com/PUJ-ICM-4013/Spottivo/blob/d77bf1e7f605c3e4a0074f85772776972af69aa3/entregables/Spottivo%20-%20Modelo%20Lean%20Canvas.docx)
